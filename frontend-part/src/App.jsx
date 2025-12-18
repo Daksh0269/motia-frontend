@@ -2,8 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, ArrowRight, CheckCircle2, Loader2, Youtube, Search, Bot, Mail } from 'lucide-react';
 
-// --- Configuration ---
-// Ensure this points to your LIVE Motia Backend
+
 const API_URL = import.meta.env.VITE_API_URL || "https://v9vhsr-4b9v3w.aksh-oz9t7120cd.motia.cloud"; 
 
 function App() {
